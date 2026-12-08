@@ -1,0 +1,9 @@
+name: Calculator CI
+on: push
+
+jobs:   
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v4
