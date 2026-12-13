@@ -5,6 +5,8 @@ jobs:
   test:
   runs-on: ubuntu-latest
   Steps:
+    - name: Get the code
+     uses: actions/checkout@v4
     student: Priya
     course: DevOps
     skills:
