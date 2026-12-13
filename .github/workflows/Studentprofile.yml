@@ -1,0 +1,8 @@
+student: Priya
+course: DevOps
+skills:
+- Linux
+- Git
+address:
+city: Chennai
+pin: "600001"
