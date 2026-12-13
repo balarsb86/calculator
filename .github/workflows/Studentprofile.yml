@@ -1,9 +1,9 @@
 name: Studentprofile
 on: push
--branch: Main
+branches: [Main]
 jobs:
-  test1:
-  runs-on: Ubuntu-latest
+  test:
+  runs-on: ubuntu-latest
   Steps:
     student: Priya
     course: DevOps
