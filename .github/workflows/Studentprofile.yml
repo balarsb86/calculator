@@ -1,8 +1,15 @@
-student: Priya
-course: DevOps
-skills:
-- Linux
-- Git
-address:
-city: Chennai
-pin: "600001"
+name: Studentprofile
+on: push
+-branch: Main
+jobs:
+  test1:
+  runs-on: Ubuntu-latest
+  Steps:
+    student: Priya
+    course: DevOps
+    skills:
+         - Linux
+         - Git
+    address:
+    city: Chennai
+    pin: "600001"
